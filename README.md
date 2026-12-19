@@ -29,3 +29,4 @@ A zero-dependency Python script and GitHub Actions workflow that checks tonight'
 | --- | --- | --- |
 | `NTFY_TOPIC` | `humhead-plants-30252` | The ntfy.sh topic to post alerts to. |
 | `FORCE_TEST` | `false` | Set to `true` to simulate a `28.0°F` low and force a test notification. |
+
